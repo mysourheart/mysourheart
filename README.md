@@ -11,4 +11,4 @@
 <br>
 <br>
 </a>
-wip oopsie poopsie
+<a href="https://github.com/mortisfication">func</a> ⌖ <a href="https://github.com/BadFishlers">fish</a> ⌖ <a href="https://github.com/moralifying">gramps</a>
