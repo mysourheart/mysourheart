@@ -1,1 +1,6 @@
-wip. sooooorrryyyy
+<p align="center"> $\color{#2379f3}{I'm}$ $\color{#9ef26a}{still}$ $\color{#9ef26a}{rockin'}$ $\color{#f1143c}{your}$ $\color{#9ef26a}{hoodie,}$ $\color{#9ef26a}{and}$ $\color{#9ef26a}{chewing}$ $\color{#9ef26a}{on}$ $\color{#9ef26a}{the}$ $\color{#9ef26a}{strings!}$
+<p align="center"> $\color{#9ef26a}{It}$ $\color{#9ef26a}{makes}$ $\color{#2379f3}{me}$ $\color{#9ef26a}{think}$ $\color{#9ef26a}{about}$ $\color{#f1143c}{you}$ $\color{#9ef26a}{so}$ $\color{#2379f3}{I}$ $\color{#9ef26a}{wear}$ $\color{#9ef26a}{it}$ $\color{#9ef26a}{when}$ $\color{#2379f3}{I}$ $\color{#9ef26a}{sleep!}$ $\color{#f1143c}{♡}$
+<br>
+<br>
+<br>
+<a href="https://sourstuff.atabook.org/"> <img src="https://github.com/mapleham/hi/blob/3eb0d921aec2406deed022b9d6b23dfe1cf01437/Untitled2784_20261206173407.PNG" alt="sign my atabook!" width="180"/>  <a href="https://pronouns.cc/@soursourstuff">  <img src="https://github.com/mapleham/hi/blob/b328e05f7e4d2b81924db09db611c5db93dfd411/Untitled2784_20261206173220.PNG" alt="info stuff" width="150"/> <a href="https://sourstuff.straw.page/">  <img src="https://github.com/mapleham/hi/blob/92b592bda3fa5bf88fa2703ae6839611121dcdd4/Untitled2784_20261206173329.PNG" alt="info stuff" width="165"/>
