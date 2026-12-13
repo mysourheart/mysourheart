@@ -1,4 +1,4 @@
-<p align="center"> $\color{#2379f3}{wip}$ $\color{#f1143c}{♡}$
+<p align="center"> $\color{#2379f3}{Can}$ $\color{#2379f3}{you}$ $\color{#2379f3}{see?}$ $\color{#2379f3}{The}$ $\color{#2379f3}{sun}$ $\color{#2379f3}{is}$ $\color{#2379f3}{shinin'}$ $\color{#2379f3}{on}$ $\color{#2379f3}{me!}$ $\color{#f1143c}{♡}$
 <br>
 <br>
 <br>
